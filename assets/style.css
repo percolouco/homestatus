@@ -1,0 +1,65 @@
+:root {
+  --bg-main: #0d1117;
+  --bg-card: #161b22;
+  --bg-card-hover: #1c2128;
+  --border-color: #30363d;
+  --text-muted: #8b949e;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: #e6edf3;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+.navbar {
+  background-color: #161b22 !important;
+  border-bottom-color: var(--border-color) !important;
+}
+
+.card-stat {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  transition: border-color 0.2s ease;
+}
+
+.card-stat:hover {
+  border-color: #484f58;
+  background-color: var(--bg-card-hover);
+}
+
+.card-body {
+  padding: 1.1rem 1.25rem;
+}
+
+.progress {
+  background-color: #21262d;
+}
+
+/* Temp color classes */
+.temp-ok    { color: #3fb950; }
+.temp-warm  { color: #d29922; }
+.temp-hot   { color: #f85149; }
+
+/* Disk bar colors */
+.disk-ok   .progress-bar { background-color: #1f6feb !important; }
+.disk-warn .progress-bar { background-color: #d29922 !important; }
+.disk-crit .progress-bar { background-color: #f85149 !important; }
+
+/* Chart grid lines */
+canvas {
+  max-height: 120px;
+}
+
+.badge {
+  font-size: 0.72rem;
+  padding: 0.35em 0.65em;
+}
+
+#status-dot {
+  font-size: 0.8rem;
+}
+.status-ok   { background-color: #1a7f37 !important; color: #3fb950; }
+.status-err  { background-color: #6e1010 !important; color: #f85149; }
